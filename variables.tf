@@ -19,11 +19,11 @@ variable "vm_name" {
   type        = string
   default     = "vm-win-server"
 }
-
+#
 variable "vm_size" {
   description = "Size/SKU of the VM"
   type        = string
-  default     = "Standard_B2s"
+  default     = "Standard_D2_v3"
 }
 
 variable "admin_username" {
